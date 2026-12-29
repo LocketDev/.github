@@ -8,7 +8,7 @@
 
 A light League of Legends companion for Windows. No ads, no account, no browser running behind your game.
 
-[Download for Windows](https://gspil.dev/locket/) · [Source](https://github.com/LocketDev/locket) · [Privacy](https://gspil.dev/locket/privacy)
+[Download for Windows](https://gspil.dev/locket/) · [Source](https://github.com/LocketDev/Locket) · [Privacy](https://gspil.dev/locket/privacy)
 
 </div>
 
@@ -22,5 +22,5 @@ A light League of Legends companion for Windows. No ads, no account, no browser 
 
 ## Repositories
 
-- **[locket](https://github.com/LocketDev/locket)** — the Windows app
+- **[Locket](https://github.com/LocketDev/Locket)** — the Windows app
 - **[.github](https://github.com/LocketDev/.github)** — organization profile
